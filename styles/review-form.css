@@ -251,3 +251,11 @@ textarea:focus {
 .review-summary dd {
     margin: 0.15rem 0 0;
 }
+
+.confirmation-card {
+    min-height: 26rem;
+}
+
+.review-summary {
+    min-height: 16rem;
+}
