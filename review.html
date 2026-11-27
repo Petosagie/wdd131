@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirmation page for submitted product reviews.">
+    <title>WDD 131 |Dynamic Web Fundamentals |Review Submitted</title>
+    <meta name="author" content="Osagie Ohenhen">
+    <link rel="stylesheet" href="styles/review-form.css">
+    <script src="scripts/products.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <section class="confirmation-card" aria-live="polite">
+            <h2>Thank You for Your Review</h2>
+            <p>
+                You have completed <strong id="reviewCount">1</strong>
+                <span id="reviewPlural">review</span> on this browser.
+            </p>
+
+            <dl class="review-summary" id="reviewSummary"></dl>
+
+            <div class="form-actions">
+                <a href="form.html" class="secondary-btn">Submit Another Review</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="currentYear">2026</span> | Product Review Assignment</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
