@@ -636,6 +636,12 @@ img {
     gap: 0.65rem;
 }
 
+.social-links img {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
 .social-links a {
     display: inline-grid;
     place-items: center;
