@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Osagie Ohenhen">
+    <meta name="description"
+        content="OsagieHomes – Find, Rent, Buy, and Invest in verified residential apartments, family houses, corporate offices, and commercial properties.">
+    <title>OsagieHomes | Find. Rent. Buy. Invest.</title>
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <!-- Google Fonts: Poppins, Open Sans, and Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <!-- Site Header & Navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="OsagieHomes Home">
+                <img src="images/site_plan_logo.jpg" alt="OsagieHomes Logo" width="54" height="54">
+                <span class="brand-name">Osagie<span>Homes</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle Navigation Menu"
+                aria-expanded="false" aria-controls="primary-nav">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="properties.html?category=rentals">Rentals</a></li>
+                    <li><a href="properties.html?category=sales">Sales</a></li>
+                    <li><a href="properties.html?category=apartments">Apartments</a></li>
+                    <li><a href="properties.html?category=offices">Offices</a></li>
+                    <li><a href="properties.html?category=commercial">Commercial Properties</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="hero-banner" aria-labelledby="hero-heading">
+            <div class="hero-overlay">
+                <div class="hero-box">
+                    <p class="hero-subtitle">Find. Rent. Buy. Invest.</p>
+                    <h1 id="hero-heading">Find Your Ideal Property</h1>
+                    <p id="welcome-user-banner" class="welcome-banner"></p>
+                    <div class="hero-actions">
+                        <a href="properties.html?category=rentals" class="btn btn-gold">Browse Rentals</a>
+                        <a href="properties.html?category=sales" class="btn btn-outline">Explore Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Filter Bar -->
+        <section class="filter-bar-section" aria-label="Quick Property Search">
+            <div class="container">
+                <form id="quick-search-form" class="quick-search-form">
+                    <div class="form-group">
+                        <label for="search-keyword">Location or Property Type</label>
+                        <input type="text" id="search-keyword" name="keyword"
+                            placeholder="e.g., Villa, Studio, Office...">
+                    </div>
+                    <div class="form-group">
+                        <label for="search-listing">Listing Type</label>
+                        <select id="search-listing" name="listing">
+                            <option value="all">All Listings</option>
+                            <option value="rent">For Rent</option>
+                            <option value="sale">For Sale</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-navy">Search Properties</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Featured Rentals -->
+        <section class="property-section" aria-labelledby="featured-rentals-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="featured-rentals-heading">Featured Rentals</h2>
+                    <p>Verified residential apartments, villas, and studios ready for immediate move-in.</p>
+                </div>
+                <div class="property-grid" id="featured-rentals-grid">
+                    <!-- Populated dynamically via app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Properties for Sale -->
+        <section class="property-section alt-bg" aria-labelledby="properties-sale-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="properties-sale-heading">Properties for Sale</h2>
+                    <p>High-value family homes, corporate offices, and commercial retail investments.</p>
+                </div>
+                <div class="property-grid" id="featured-sales-grid">
+                    <!-- Populated dynamically via app.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <a href="properties.html?category=rentals">Rentals</a>
+                <a href="properties.html?category=sales">Sales</a>
+                <a href="properties.html?category=apartments">Apartments</a>
+                <a href="properties.html?category=offices">Offices</a>
+                <a href="properties.html?category=commercial">Commercial</a>
+                <a href="signup.html">Sign Up</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+
+            <div class="social-links" aria-label="Social Media Links">
+                <a href="https://facebook.com" target="_blank" rel="noopener"
+                    aria-label="OsagieHomes on Facebook">FB</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener"
+                    aria-label="OsagieHomes on Instagram">IG</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener"
+                    aria-label="OsagieHomes on LinkedIn">IN</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> OsagieHomes – Find. Rent. Buy. Invest. | www.osagiehomes.com</p>
+        </div>
+    </footer>
+
+    <!-- Property Details Modal -->
+    <dialog id="property-modal" class="property-modal">
+        <div id="modal-content"></div>
+    </dialog>
+
+    <script src="scripts/app.js" defer></script>
+</body>
+
+</html>
