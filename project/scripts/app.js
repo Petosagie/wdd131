@@ -739,9 +739,9 @@ function initForms() {
             const message = document.getElementById("contact-message").value.trim();
             const feedback = document.getElementById("contact-feedback");
 
-            if (!name || !email.includes("@") || !message) {
+            if (!name || !email.includes("@") || !enquiryType || !message) {
                 feedback.className = "form-feedback error";
-                feedback.textContent = `Please enter your name, a valid email address, and your enquiry message.`;
+                feedback.textContent = `Please enter your name, a valid email address, an enquiry purpose, and your enquiry message.`;
                 return;
             }
 
