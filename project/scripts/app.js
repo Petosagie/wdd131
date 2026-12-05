@@ -798,6 +798,11 @@ function initGlobalUI() {
 
     updateSavedCounter();
 }
+// Dynamically set the last modified date
+const lastMod = document.getElementById("lastModified");
+if (lastMod) {
+    lastMod.textContent = `Last Modification: ${document.lastModified}`;
+}
 
 document.addEventListener("DOMContentLoaded", () => {
     initGlobalUI();
